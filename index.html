@@ -122,7 +122,7 @@ section.block { padding-block: 64px; border-top: 2px dashed var(--line); }
 .block-head p { max-width: 30em; color: var(--muted); }
 
 /* App cards */
-.apps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+.apps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
 .app {
   background: var(--card); border: 2px solid var(--ink); border-radius: 16px;
   display: flex; flex-direction: column; box-shadow: 6px 6px 0 var(--ink); overflow: hidden;
@@ -339,6 +339,25 @@ footer .links { display: flex; gap: 8px 20px; flex-wrap: wrap; }
             <div class="actions">
               <a class="btn primary" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/download/subscription-tracker/Subscription.Tracker.zip">Download for Mac</a>
               <a class="btn ghost" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/tag/subscription-tracker" target="_blank" rel="noopener">Release notes</a>
+            </div>
+          </div>
+        </article>
+        <article class="app" aria-labelledby="vki-title">
+          <div class="app-head">
+            <div class="app-icon"><img src="img/volume-key-interceptor-icon.png" alt="" width="88" height="88"></div>
+            <div>
+              <p class="kicker">Utility · macOS 13+</p>
+              <h3 id="vki-title">Volume Key Interceptor</h3>
+            </div>
+          </div>
+          <div class="app-body">
+            <p>A small menu bar utility that catches your Mac's volume keys so the built-in volume display doesn't appear. Handy if you just don't want it, or if you use a replacement like <a href="https://v3.airbuddy.app" target="_blank" rel="noopener">AirBuddy</a>.</p>
+            <ul class="facts" aria-label="Volume Key Interceptor at a glance">
+              <li>Free</li><li>Lives in the menu bar</li><li>Needs Accessibility access</li>
+            </ul>
+            <div class="actions">
+              <a class="btn primary" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/download/volume-key-interceptor/Volume.Key.Interceptor.zip">Download for Mac</a>
+              <a class="btn ghost" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/tag/volume-key-interceptor" target="_blank" rel="noopener">Release notes</a>
             </div>
           </div>
         </article>
