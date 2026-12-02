@@ -129,7 +129,9 @@ section.block { padding-block: 64px; border-top: 2px dashed var(--line); }
 }
 .app-head { display: flex; gap: 18px; align-items: center; padding: 24px 24px 0; }
 .app-icon { width: 76px; height: 76px; border-radius: 18px; flex: none; border: 2px solid var(--ink); background: var(--paper); display: grid; place-items: center; overflow: hidden; }
-.app-icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.app-icon img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.app-icon:has(img) { width: 88px; height: 88px; margin: -6px; border: 0; border-radius: 0; background: none; overflow: visible; }
+.app-icon:has(img) img { filter: drop-shadow(0 3px 4px rgba(22,32,58,.25)); }
 .app-icon svg { width: 46px; height: 46px; }
 .app .kicker { font-family: var(--pixel); font-size: .55rem; letter-spacing: .08em; color: var(--muted); text-transform: uppercase; }
 .app h3 { font-size: 1.7rem; font-weight: 800; margin-top: 8px; }
@@ -285,9 +287,9 @@ footer .links { display: flex; gap: 8px 20px; flex-wrap: wrap; }
 
         <article class="app" aria-labelledby="journal-title">
           <div class="app-head">
-            <div class="app-icon"><svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="5" width="22" height="30" rx="3" fill="var(--card)"/><path d="M14 5v30"/><path d="M18 13h8M18 19h8M18 25h5"/><circle cx="31" cy="9" r="3" fill="var(--target)" stroke="none"/></svg></div>
+            <div class="app-icon"><img src="img/journal-icon.png" alt="" width="88" height="88"></div>
             <div>
-              <p class="kicker">Writing · macOS</p>
+              <p class="kicker">Writing · macOS 15+</p>
               <h3 id="journal-title">Journal</h3>
             </div>
           </div>
@@ -304,9 +306,9 @@ footer .links { display: flex; gap: 8px 20px; flex-wrap: wrap; }
         </article>
         <article class="app" aria-labelledby="notes-title">
           <div class="app-head">
-            <div class="app-icon"><svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="9" width="32" height="22" rx="3" fill="var(--card)"/><path d="M9 26V15l4 5 4-5v11"/><path d="M27 15v10M23 21l4 4 4-4" stroke="var(--target)"/></svg></div>
+            <div class="app-icon"><img src="img/markdown-notes-icon.png" alt="" width="88" height="88"></div>
             <div>
-              <p class="kicker">Notes · macOS</p>
+              <p class="kicker">Notes · macOS 15+</p>
               <h3 id="notes-title">Markdown Notes</h3>
             </div>
           </div>
@@ -323,9 +325,9 @@ footer .links { display: flex; gap: 8px 20px; flex-wrap: wrap; }
         </article>
         <article class="app" aria-labelledby="subs-title">
           <div class="app-head">
-            <div class="app-icon"><svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="9" width="28" height="24" rx="3" fill="var(--card)"/><path d="M6 16h28M13 5v7M27 5v7"/><circle cx="20" cy="24.5" r="5" fill="var(--target)" stroke="none"/><path d="M20 21.5v6M18.2 23h3" stroke="var(--card)" stroke-width="1.6"/></svg></div>
+            <div class="app-icon"><img src="img/subscription-tracker-icon.png" alt="" width="88" height="88"></div>
             <div>
-              <p class="kicker">Money · macOS</p>
+              <p class="kicker">Money · macOS 26+</p>
               <h3 id="subs-title">Subscription Tracker</h3>
             </div>
           </div>
