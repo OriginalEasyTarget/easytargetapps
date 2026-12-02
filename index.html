@@ -122,7 +122,7 @@ section.block { padding-block: 64px; border-top: 2px dashed var(--line); }
 .block-head p { max-width: 30em; color: var(--muted); }
 
 /* App cards */
-.apps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+.apps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
 .app {
   background: var(--card); border: 2px solid var(--ink); border-radius: 16px;
   display: flex; flex-direction: column; box-shadow: 6px 6px 0 var(--ink); overflow: hidden;
@@ -132,15 +132,13 @@ section.block { padding-block: 64px; border-top: 2px dashed var(--line); }
 .app-icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .app-icon svg { width: 46px; height: 46px; }
 .app .kicker { font-family: var(--pixel); font-size: .55rem; letter-spacing: .08em; color: var(--muted); text-transform: uppercase; }
-.app h3 { font-size: 2rem; font-weight: 800; margin-top: 8px; }
+.app h3 { font-size: 1.7rem; font-weight: 800; margin-top: 8px; }
 .app-body { padding: 20px 24px 24px; display: flex; flex-direction: column; gap: 16px; flex: 1; }
 .facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
 .facts li { border: 1.5px solid var(--line); border-radius: 999px; padding: 4px 12px; font-size: .85rem; font-weight: 700; font-variant-numeric: tabular-nums; }
 .note { border-left: 3px solid var(--brass); padding-left: 12px; font-style: italic; color: var(--muted); }
 .app .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 4px; }
 .app .actions .btn { padding: 12px 18px; }
-.app.soon { border-style: dashed; box-shadow: none; }
-.app.soon .app-icon { border-style: dashed; }
 
 /* Installing */
 .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin: 0; padding: 0; list-style: none; counter-reset: step; }
@@ -285,23 +283,60 @@ footer .links { display: flex; gap: 8px 20px; flex-wrap: wrap; }
         </article>
         -->
 
-        <article class="app soon" aria-labelledby="soon-title">
+        <article class="app" aria-labelledby="journal-title">
           <div class="app-head">
-            <div class="app-icon">
-              <svg viewBox="0 0 40 40" aria-hidden="true">
-                <circle cx="20" cy="20" r="16" fill="none" stroke="var(--muted)" stroke-width="2" stroke-dasharray="4 4"/>
-                <circle cx="20" cy="20" r="4" fill="var(--target)"/>
-              </svg>
-            </div>
+            <div class="app-icon"><svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="5" width="22" height="30" rx="3" fill="var(--card)"/><path d="M14 5v30"/><path d="M18 13h8M18 19h8M18 25h5"/><circle cx="31" cy="9" r="3" fill="var(--target)" stroke="none"/></svg></div>
             <div>
-              <p class="kicker">Coming soon</p>
-              <h3 id="soon-title">First app on the way</h3>
+              <p class="kicker">Writing · macOS</p>
+              <h3 id="journal-title">Journal</h3>
             </div>
           </div>
           <div class="app-body">
-            <p>The first apps are being packaged up for download. Check back soon, or play a game while you wait.</p>
+            <p>A simple, private place to write a daily journal on your Mac.</p>
+            <ul class="facts" aria-label="Journal at a glance">
+              <li>Free</li><li>Stays on your Mac</li>
+            </ul>
             <div class="actions">
-              <a class="btn ghost" href="https://easytargetgames.com/">Play a game</a>
+              <!-- TODO: point at the GitHub Release asset, e.g. https://github.com/OriginalEasyTarget/REPO/releases/latest/download/Journal.dmg, then drop aria-disabled. -->
+              <a class="btn primary" href="#journal-title" aria-disabled="true">Download coming soon</a>
+            </div>
+          </div>
+        </article>
+        <article class="app" aria-labelledby="notes-title">
+          <div class="app-head">
+            <div class="app-icon"><svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="9" width="32" height="22" rx="3" fill="var(--card)"/><path d="M9 26V15l4 5 4-5v11"/><path d="M27 15v10M23 21l4 4 4-4" stroke="var(--target)"/></svg></div>
+            <div>
+              <p class="kicker">Notes · macOS</p>
+              <h3 id="notes-title">Markdown Notes</h3>
+            </div>
+          </div>
+          <div class="app-body">
+            <p>Write and organize notes in plain Markdown, with a clean preview.</p>
+            <ul class="facts" aria-label="Markdown Notes at a glance">
+              <li>Free</li><li>Plain Markdown files</li>
+            </ul>
+            <div class="actions">
+              <!-- TODO: point at the GitHub Release asset, e.g. https://github.com/OriginalEasyTarget/REPO/releases/latest/download/MarkdownNotes.dmg, then drop aria-disabled. -->
+              <a class="btn primary" href="#notes-title" aria-disabled="true">Download coming soon</a>
+            </div>
+          </div>
+        </article>
+        <article class="app" aria-labelledby="subs-title">
+          <div class="app-head">
+            <div class="app-icon"><svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="9" width="28" height="24" rx="3" fill="var(--card)"/><path d="M6 16h28M13 5v7M27 5v7"/><circle cx="20" cy="24.5" r="5" fill="var(--target)" stroke="none"/><path d="M20 21.5v6M18.2 23h3" stroke="var(--card)" stroke-width="1.6"/></svg></div>
+            <div>
+              <p class="kicker">Money · macOS</p>
+              <h3 id="subs-title">Subscription Tracker</h3>
+            </div>
+          </div>
+          <div class="app-body">
+            <p>Keep track of your subscriptions and see what they cost each month and each year.</p>
+            <ul class="facts" aria-label="Subscription Tracker at a glance">
+              <li>Free</li><li>Monthly &amp; annual totals</li>
+            </ul>
+            <div class="actions">
+              <!-- TODO: point at the GitHub Release asset, e.g. https://github.com/OriginalEasyTarget/REPO/releases/latest/download/SubscriptionTracker.dmg, then drop aria-disabled. -->
+              <a class="btn primary" href="#subs-title" aria-disabled="true">Download coming soon</a>
             </div>
           </div>
         </article>
