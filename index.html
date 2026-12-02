@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="utf-8">
+<title>EasyTarget Apps</title>
+<meta name="description" content="Small, free macOS apps from EasyTarget. Download, drag to Applications, done. No ads or sign-ups.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EasyTarget Apps">
+<meta property="og:title" content="EasyTarget Apps">
+<meta property="og:description" content="Small, free macOS apps from EasyTarget. Download, drag to Applications, done. No ads or sign-ups.">
+<meta property="og:url" content="https://easytargetapps.com/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="EasyTarget Apps">
+<meta name="twitter:description" content="Small, free macOS apps from EasyTarget. Download, drag to Applications, done. No ads or sign-ups.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Press+Start+2P&display=swap">
+<style>
+/* Sister site to easytargetgames.com. Same tokens, type and card style.
+   Layout: hero, app cards, "Installing" steps, "Why EasyTarget?", coffee tips via PayPal. */
+:root {
+  --paper: #edf1f5;
+  --card: #ffffff;
+  --ink: #16203a;
+  --muted: #55607a;
+  --line: #cdd5e0;
+  --target: #d63f2c;
+  --brass: #e5a321;
+  --brass-ink: #2a1d02;
+  --shadow: 0 1px 0 rgba(22,32,58,.06), 0 10px 30px -18px rgba(22,32,58,.35);
+  --display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --body: "Atkinson Hyperlegible", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --pixel: "Press Start 2P", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0f1628; --card: #161f37; --ink: #e8edf6; --muted: #9ba6bf; --line: #27324f;
+    --target: #ff6b55; --brass: #f2bb45; --brass-ink: #241800;
+    --shadow: 0 1px 0 rgba(0,0,0,.3), 0 14px 34px -18px rgba(0,0,0,.7);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0f1628; --card: #161f37; --ink: #e8edf6; --muted: #9ba6bf; --line: #27324f;
+  --target: #ff6b55; --brass: #f2bb45; --brass-ink: #241800;
+  --shadow: 0 1px 0 rgba(0,0,0,.3), 0 14px 34px -18px rgba(0,0,0,.7);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: var(--body); font-size: 1.0625rem; line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--brass); outline-offset: 3px; border-radius: 6px; }
+.wrap {
+  max-width: 1120px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+h1, h2, h3 { font-family: var(--display); line-height: 1.08; text-wrap: balance; margin: 0; letter-spacing: -0.01em; }
+p { margin: 0; }
+.eyebrow { font-family: var(--pixel); font-size: .625rem; letter-spacing: .08em; text-transform: uppercase; color: var(--target); }
+
+/* Header */
+.top { padding-block: 20px; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.brand svg { width: 40px; height: 40px; flex: none; }
+.brand b { font-family: var(--display); font-weight: 800; font-size: 1.25rem; letter-spacing: -0.01em; line-height: 1; }
+.brand small { display: block; font-family: var(--pixel); font-size: .5rem; letter-spacing: .12em; color: var(--muted); margin-top: 6px; }
+.nav { display: flex; gap: 6px 20px; flex-wrap: wrap; font-weight: 700; font-size: .95rem; }
+.nav a { text-decoration: none; padding: 4px 0; border-bottom: 2px solid transparent; }
+.nav a:hover { border-bottom-color: var(--target); }
+
+/* Buttons */
+.btn {
+  display: inline-flex; align-items: center; gap: 10px; justify-content: center;
+  font: 700 1rem/1 var(--body); text-decoration: none; cursor: pointer;
+  padding: 14px 20px; border-radius: 10px; border: 2px solid var(--ink);
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+.btn:hover { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 var(--ink); }
+.btn:active { transform: none; box-shadow: none; }
+.btn.primary { background: var(--ink); color: var(--paper); }
+.btn.primary:hover { box-shadow: 4px 4px 0 var(--target); }
+.btn.ghost { background: transparent; color: var(--ink); }
+.btn.coffee { background: var(--brass); color: var(--brass-ink); border-color: var(--brass-ink); }
+:root[data-theme="dark"] .btn.coffee, :root[data-theme="dark"] .btn.coffee:hover { border-color: var(--brass); }
+.btn svg { width: 20px; height: 20px; flex: none; }
+.btn[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+
+/* Hero */
+.hero { padding-block: 40px 64px; }
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 40px; align-items: center; }
+.hero h1 { font-size: clamp(2.4rem, 5.6vw, 4.4rem); font-weight: 800; margin-top: 14px; }
+.hero h1 em { font-style: normal; color: var(--target); }
+.lede { margin-top: 20px; max-width: 34em; font-size: 1.15rem; }
+.cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+
+/* Hero picture: a little Mac window with the target in it */
+.window {
+  background: var(--card); border: 2px solid var(--ink); border-radius: 14px;
+  box-shadow: 6px 6px 0 var(--ink); overflow: hidden; max-width: 420px; margin-left: auto;
+}
+.window .bar { display: flex; gap: 7px; align-items: center; padding: 10px 12px; border-bottom: 2px solid var(--ink); }
+.window .bar i { width: 12px; height: 12px; border-radius: 50%; border: 1.5px solid var(--ink); }
+.window .bar i:nth-child(1) { background: #ff5f57; } .window .bar i:nth-child(2) { background: #febc2e; } .window .bar i:nth-child(3) { background: #28c840; }
+.window .bar span { margin-left: auto; font-family: var(--pixel); font-size: .5rem; letter-spacing: .1em; color: var(--muted); }
+.window .pane { display: grid; place-items: center; padding: 36px 20px; gap: 14px; }
+.window .pane svg { width: 120px; height: 120px; }
+.window .pane p { font-family: var(--pixel); font-size: .55rem; letter-spacing: .08em; color: var(--muted); text-align: center; line-height: 2; }
+
+/* Sections */
+section.block { padding-block: 64px; border-top: 2px dashed var(--line); }
+.block-head { display: flex; justify-content: space-between; align-items: end; gap: 16px 32px; flex-wrap: wrap; margin-bottom: 32px; }
+.block-head h2 { font-size: clamp(1.9rem, 3.6vw, 2.8rem); font-weight: 800; margin-top: 10px; }
+.block-head p { max-width: 30em; color: var(--muted); }
+
+/* App cards */
+.apps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+.app {
+  background: var(--card); border: 2px solid var(--ink); border-radius: 16px;
+  display: flex; flex-direction: column; box-shadow: 6px 6px 0 var(--ink); overflow: hidden;
+}
+.app-head { display: flex; gap: 18px; align-items: center; padding: 24px 24px 0; }
+.app-icon { width: 76px; height: 76px; border-radius: 18px; flex: none; border: 2px solid var(--ink); background: var(--paper); display: grid; place-items: center; overflow: hidden; }
+.app-icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.app-icon svg { width: 46px; height: 46px; }
+.app .kicker { font-family: var(--pixel); font-size: .55rem; letter-spacing: .08em; color: var(--muted); text-transform: uppercase; }
+.app h3 { font-size: 2rem; font-weight: 800; margin-top: 8px; }
+.app-body { padding: 20px 24px 24px; display: flex; flex-direction: column; gap: 16px; flex: 1; }
+.facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.facts li { border: 1.5px solid var(--line); border-radius: 999px; padding: 4px 12px; font-size: .85rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.note { border-left: 3px solid var(--brass); padding-left: 12px; font-style: italic; color: var(--muted); }
+.app .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 4px; }
+.app .actions .btn { padding: 12px 18px; }
+.app.soon { border-style: dashed; box-shadow: none; }
+.app.soon .app-icon { border-style: dashed; }
+
+/* Installing */
+.steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin: 0; padding: 0; list-style: none; counter-reset: step; }
+.steps li { display: flex; flex-direction: column; gap: 8px; counter-increment: step; }
+.steps li::before { content: counter(step); font-family: var(--pixel); font-size: .8rem; color: var(--target); width: 2.6rem; height: 2.6rem; border: 2px solid var(--ink); border-radius: 50%; display: grid; place-items: center; background: var(--card); }
+.steps h3 { font-size: 1.2rem; font-weight: 800; }
+.steps p { color: var(--muted); font-size: .98rem; }
+.gatekeeper { margin-top: 32px; background: var(--card); border: 2px solid var(--line); border-radius: 14px; padding: 20px 24px; color: var(--muted); font-size: .98rem; }
+.gatekeeper b { color: var(--ink); }
+
+/* Why */
+.what { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px 32px; align-items: baseline; }
+.what h2 { font-size: 1.5rem; font-weight: 800; }
+.what p { color: var(--muted); max-width: 40em; }
+.what p + p { grid-column: 2; }
+section.block.what-band { padding-block: 40px; }
+
+/* Coffee */
+.coffee-band { padding-block: 64px 72px; border-top: 2px dashed var(--line); }
+.jar {
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 28px; align-items: center;
+  background: var(--card); border: 2px solid var(--ink); border-radius: 18px; padding: 32px; box-shadow: 6px 6px 0 var(--brass);
+}
+.jar svg.mug { width: 96px; height: 96px; }
+.tips { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.tips .btn { min-width: 4.5rem; font-variant-numeric: tabular-nums; }
+.tips .via { flex-basis: 100%; font-size: .85rem; color: var(--muted); }
+.jar h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 800; }
+.jar p { color: var(--muted); margin-top: 8px; max-width: 36em; }
+
+footer { padding-block: 28px 40px; color: var(--muted); font-size: .9rem; }
+footer .wrap { display: flex; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; }
+footer a { font-weight: 700; color: var(--ink); }
+footer .links { display: flex; gap: 8px 20px; flex-wrap: wrap; }
+
+@media (max-width: 900px) {
+  .hero .wrap { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .window { margin: 0 auto; max-width: 340px; }
+  .apps { grid-template-columns: minmax(0, 1fr); }
+  .steps { grid-template-columns: minmax(0, 1fr); }
+  .jar { grid-template-columns: minmax(0, 1fr); }
+  .jar svg.mug { width: 72px; height: 72px; }
+}
+@media (max-width: 600px) {
+  .what { grid-template-columns: minmax(0, 1fr); }
+  .what p + p { grid-column: 1; }
+}
+@media (max-width: 520px) {
+  .jar { padding: 24px; }
+  .app-head { padding: 20px 20px 0; }
+  .app-body { padding: 16px 20px 20px; }
+  .app h3 { font-size: 1.7rem; }
+}
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="EasyTarget Apps, home">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <circle cx="20" cy="20" r="18" fill="var(--card)" stroke="var(--ink)" stroke-width="2.5"/>
+        <circle cx="20" cy="20" r="12" fill="var(--target)"/>
+        <circle cx="20" cy="20" r="7" fill="var(--card)"/>
+        <circle cx="20" cy="20" r="3" fill="var(--target)"/>
+        <circle cx="31" cy="11" r="1.6" fill="var(--ink)"/><circle cx="8" cy="27" r="1.6" fill="var(--ink)"/>
+      </svg>
+      <span><b>EasyTarget</b><small>APPS</small></span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#apps">Apps</a>
+      <a href="#install">Installing</a>
+      <a href="#coffee">Buy me a coffee</a>
+      <a href="https://easytargetgames.com/">Games ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Free Mac apps</p>
+        <h1>Small Mac apps. <em>Free to download.</em></h1>
+        <p class="lede">A few apps I've made for macOS. Download one, drag it to Applications, and you're done. No ads, no accounts, no subscriptions.</p>
+        <div class="cta">
+          <a class="btn primary" href="#apps">See the apps</a>
+          <a class="btn ghost" href="https://easytargetgames.com/">Looking for the games?</a>
+        </div>
+      </div>
+      <div class="window" aria-hidden="true">
+        <div class="bar"><i></i><i></i><i></i><span>EASYTARGET.APP</span></div>
+        <div class="pane">
+          <svg viewBox="0 0 40 40">
+            <circle cx="20" cy="20" r="18" fill="var(--card)" stroke="var(--ink)" stroke-width="2"/>
+            <circle cx="20" cy="20" r="12" fill="var(--target)"/>
+            <circle cx="20" cy="20" r="7" fill="var(--card)"/>
+            <circle cx="20" cy="20" r="3" fill="var(--target)"/>
+          </svg>
+          <p>BUILT FOR MACOS<br>DRAG · DROP · DONE</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="apps" aria-labelledby="apps-title">
+    <div class="wrap">
+      <div class="block-head">
+        <div>
+          <p class="eyebrow">The shelf</p>
+          <h2 id="apps-title">The apps</h2>
+        </div>
+        <p>Each download is the latest release, straight from GitHub.</p>
+      </div>
+
+      <div class="apps">
+        <!--
+          To add an app, copy this block and fill it in. Host the .dmg or .zip as a GitHub Release
+          asset in the app's own repo, then link to it with the "latest" URL so this page never needs
+          a version bump:
+            https://github.com/OriginalEasyTarget/<repo>/releases/latest/download/<File>.dmg
+          Put the app icon (a square PNG, 256px or larger) in img/.
+
+        <article class="app" aria-labelledby="APPID-title">
+          <div class="app-head">
+            <div class="app-icon"><img src="img/APPID-icon.png" alt="" width="76" height="76"></div>
+            <div>
+              <p class="kicker">Utility · macOS 14+</p>
+              <h3 id="APPID-title">App Name</h3>
+            </div>
+          </div>
+          <div class="app-body">
+            <p>One or two sentences on what the app does.</p>
+            <ul class="facts" aria-label="App Name at a glance">
+              <li>macOS 14 Sonoma or later</li><li>Apple silicon &amp; Intel</li><li>Free</li>
+            </ul>
+            <div class="actions">
+              <a class="btn primary" href="https://github.com/OriginalEasyTarget/REPO/releases/latest/download/AppName.dmg">Download for Mac</a>
+              <a class="btn ghost" href="https://github.com/OriginalEasyTarget/REPO/releases" target="_blank" rel="noopener">Release notes</a>
+            </div>
+          </div>
+        </article>
+        -->
+
+        <article class="app soon" aria-labelledby="soon-title">
+          <div class="app-head">
+            <div class="app-icon">
+              <svg viewBox="0 0 40 40" aria-hidden="true">
+                <circle cx="20" cy="20" r="16" fill="none" stroke="var(--muted)" stroke-width="2" stroke-dasharray="4 4"/>
+                <circle cx="20" cy="20" r="4" fill="var(--target)"/>
+              </svg>
+            </div>
+            <div>
+              <p class="kicker">Coming soon</p>
+              <h3 id="soon-title">First app on the way</h3>
+            </div>
+          </div>
+          <div class="app-body">
+            <p>The first apps are being packaged up for download. Check back soon, or play a game while you wait.</p>
+            <div class="actions">
+              <a class="btn ghost" href="https://easytargetgames.com/">Play a game</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="install" aria-labelledby="install-title">
+    <div class="wrap">
+      <div class="block-head">
+        <div>
+          <p class="eyebrow">Getting set up</p>
+          <h2 id="install-title">Installing an app</h2>
+        </div>
+        <p>It takes about a minute.</p>
+      </div>
+      <ol class="steps">
+        <li><h3>Download</h3><p>Click <b>Download for Mac</b>. The file lands in your Downloads folder.</p></li>
+        <li><h3>Open it</h3><p>Double-click the .dmg (or .zip) to open it.</p></li>
+        <li><h3>Drag to Applications</h3><p>Drag the app into your Applications folder, then open it from there or from Launchpad.</p></li>
+      </ol>
+      <p class="gatekeeper"><b>If macOS says it can't check the app:</b> open <b>System Settings → Privacy &amp; Security</b>, scroll down, and click <b>Open Anyway</b> next to the app's name. You only need to do this once.</p>
+    </div>
+  </section>
+
+  <section class="block what-band" id="why" aria-labelledby="why-title">
+    <div class="wrap what">
+      <h2 id="why-title">Why EasyTarget?</h2>
+      <p>My online gaming started with the Doom demo, which I downloaded from my college's public FTP server. If you know, you know. I had no idea what I was doing, so I was an easy target. The name stuck. 🤷‍♂️</p>
+      <p>I also make a few free games. They're over at <a href="https://easytargetgames.com/">easytargetgames.com</a>.</p>
+    </div>
+  </section>
+
+  <section class="coffee-band" id="coffee" aria-labelledby="coffee-title">
+    <div class="wrap">
+      <div class="jar">
+        <svg class="mug" viewBox="0 0 96 96" aria-hidden="true">
+          <path d="M34 14c-4 6 4 8 0 14M48 10c-4 6 4 8 0 14M62 14c-4 6 4 8 0 14" fill="none" stroke="var(--muted)" stroke-width="3" stroke-linecap="round"/>
+          <path d="M70 46h6a10 10 0 0 1 0 20h-7" fill="none" stroke="var(--ink)" stroke-width="5"/>
+          <path d="M18 36h54v30a18 18 0 0 1-18 18H36a18 18 0 0 1-18-18z" fill="var(--brass)" stroke="var(--ink)" stroke-width="4"/>
+          <circle cx="45" cy="58" r="11" fill="none" stroke="var(--ink)" stroke-width="3"/>
+          <circle cx="45" cy="58" r="4" fill="var(--target)"/>
+        </svg>
+        <div>
+          <h2 id="coffee-title">Find an app useful?</h2>
+          <p>The apps are free. If you'd like to say thanks, you can buy me a coffee through PayPal.</p>
+        </div>
+        <!-- PayPal.me name: EdMcFadden. To change it, edit the three links below. -->
+        <div class="tips" role="group" aria-label="Buy me a coffee with PayPal">
+          <a class="btn coffee" href="https://paypal.me/EdMcFadden/2USD" target="_blank" rel="noopener">$2</a>
+          <a class="btn coffee" href="https://paypal.me/EdMcFadden/5USD" target="_blank" rel="noopener">$5</a>
+          <a class="btn coffee" href="https://paypal.me/EdMcFadden/10USD" target="_blank" rel="noopener">$10</a>
+          <p class="via">via PayPal</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Made by Ed McFadden. © 2026</p>
+    <p class="links"><a href="https://easytargetgames.com/">EasyTarget Games</a><a href="https://github.com/OriginalEasyTarget">Apps on GitHub</a></p>
+  </div>
+</footer>
+</body>
+</html>
