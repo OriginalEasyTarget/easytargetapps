@@ -251,15 +251,15 @@ footer .links { display: flex; gap: 8px 20px; flex-wrap: wrap; }
           <p class="eyebrow">The shelf</p>
           <h2 id="apps-title">The apps</h2>
         </div>
-        <p>Each download is the latest release, straight from GitHub.</p>
+        <p>Each download is the latest version, straight from GitHub.</p>
       </div>
 
       <div class="apps">
         <!--
-          To add an app, copy this block and fill it in. Host the .dmg or .zip as a GitHub Release
-          asset in the app's own repo, then link to it with the "latest" URL so this page never needs
-          a version bump:
-            https://github.com/OriginalEasyTarget/<repo>/releases/latest/download/<File>.dmg
+          To add an app, make a release in this repo tagged with the app's id (e.g. "journal"),
+          attach the .zip, and copy this block. Link the download button to
+            https://github.com/OriginalEasyTarget/easytargetapps/releases/download/<tag>/<File>.zip
+          To ship an update, edit that release and replace the zip with one of the same name.
           Put the app icon (a square PNG, 256px or larger) in img/.
 
         <article class="app" aria-labelledby="APPID-title">
@@ -276,8 +276,8 @@ footer .links { display: flex; gap: 8px 20px; flex-wrap: wrap; }
               <li>macOS 14 Sonoma or later</li><li>Apple silicon &amp; Intel</li><li>Free</li>
             </ul>
             <div class="actions">
-              <a class="btn primary" href="https://github.com/OriginalEasyTarget/REPO/releases/latest/download/AppName.dmg">Download for Mac</a>
-              <a class="btn ghost" href="https://github.com/OriginalEasyTarget/REPO/releases" target="_blank" rel="noopener">Release notes</a>
+              <a class="btn primary" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/download/TAG/App.Name.zip">Download for Mac</a>
+              <a class="btn ghost" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/tag/TAG" target="_blank" rel="noopener">Release notes</a>
             </div>
           </div>
         </article>
@@ -297,8 +297,8 @@ footer .links { display: flex; gap: 8px 20px; flex-wrap: wrap; }
               <li>Free</li><li>Stays on your Mac</li>
             </ul>
             <div class="actions">
-              <!-- TODO: point at the GitHub Release asset, e.g. https://github.com/OriginalEasyTarget/REPO/releases/latest/download/Journal.dmg, then drop aria-disabled. -->
-              <a class="btn primary" href="#journal-title" aria-disabled="true">Download coming soon</a>
+              <a class="btn primary" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/download/journal/Journal.zip">Download for Mac</a>
+              <a class="btn ghost" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/tag/journal" target="_blank" rel="noopener">Release notes</a>
             </div>
           </div>
         </article>
@@ -316,8 +316,8 @@ footer .links { display: flex; gap: 8px 20px; flex-wrap: wrap; }
               <li>Free</li><li>Plain Markdown files</li>
             </ul>
             <div class="actions">
-              <!-- TODO: point at the GitHub Release asset, e.g. https://github.com/OriginalEasyTarget/REPO/releases/latest/download/MarkdownNotes.dmg, then drop aria-disabled. -->
-              <a class="btn primary" href="#notes-title" aria-disabled="true">Download coming soon</a>
+              <a class="btn primary" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/download/markdown-notes/Markdown.Notes.zip">Download for Mac</a>
+              <a class="btn ghost" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/tag/markdown-notes" target="_blank" rel="noopener">Release notes</a>
             </div>
           </div>
         </article>
@@ -335,8 +335,8 @@ footer .links { display: flex; gap: 8px 20px; flex-wrap: wrap; }
               <li>Free</li><li>Monthly &amp; annual totals</li>
             </ul>
             <div class="actions">
-              <!-- TODO: point at the GitHub Release asset, e.g. https://github.com/OriginalEasyTarget/REPO/releases/latest/download/SubscriptionTracker.dmg, then drop aria-disabled. -->
-              <a class="btn primary" href="#subs-title" aria-disabled="true">Download coming soon</a>
+              <a class="btn primary" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/download/subscription-tracker/Subscription.Tracker.zip">Download for Mac</a>
+              <a class="btn ghost" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/tag/subscription-tracker" target="_blank" rel="noopener">Release notes</a>
             </div>
           </div>
         </article>
@@ -355,7 +355,7 @@ footer .links { display: flex; gap: 8px 20px; flex-wrap: wrap; }
       </div>
       <ol class="steps">
         <li><h3>Download</h3><p>Click <b>Download for Mac</b>. The file lands in your Downloads folder.</p></li>
-        <li><h3>Open it</h3><p>Double-click the .dmg (or .zip) to open it.</p></li>
+        <li><h3>Unzip it</h3><p>Double-click the .zip to unzip it.</p></li>
         <li><h3>Drag to Applications</h3><p>Drag the app into your Applications folder, then open it from there or from Launchpad.</p></li>
       </ol>
       <p class="gatekeeper"><b>If macOS says it can't check the app:</b> open <b>System Settings → Privacy &amp; Security</b>, scroll down, and click <b>Open Anyway</b> next to the app's name. You only need to do this once.</p>
