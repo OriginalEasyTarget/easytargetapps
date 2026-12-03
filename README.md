@@ -14,7 +14,7 @@ Plain static HTML, no build step. Edit `index.html`, and put app icons in `img/`
    `https://github.com/OriginalEasyTarget/easytargetapps/releases/download/<tag>/<File>.zip`.
 3. To ship an update, edit that release and replace the zip with one of the same name. The page needs no change.
 
-Current releases: `journal`, `markdown-notes`, `subscription-tracker`, `volume-key-interceptor`, `claude-usage`.
+Current releases: `journal`, `markdown-notes`, `subscription-tracker`, `volume-key-interceptor`, `claude-usage`, `your-messaging-journey`.
 
 Don't commit `.dmg` files to this repo: GitHub Pages sites are capped at 1 GB and files at 100 MB.
 
