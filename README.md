@@ -9,7 +9,7 @@ Plain static HTML, no build step. Edit `index.html`, and put app icons in `img/`
 
 1. In this repo's Releases, publish a release tagged with the app's id (e.g. `journal`) and attach the zip
    (in Finder: right-click the .app → Compress).
-2. In `index.html`, copy the commented-out app card template inside `<div class="apps">` and fill it in.
+2. In `index.html`, copy the commented-out app card template inside `<section class="apps">` and fill it in.
    Link the download button to
    `https://github.com/OriginalEasyTarget/easytargetapps/releases/download/<tag>/<File>.zip`.
 3. To ship an update, edit that release and replace the zip with one of the same name. The page needs no change.
