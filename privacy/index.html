@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="utf-8">
+<title>Privacy Policy · EasyTarget Apps</title>
+<meta name="description" content="Privacy policy for EasyTarget's macOS apps and the easytargetapps.com website.">
+<link rel="canonical" href="https://easytargetapps.com/privacy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EasyTarget Apps">
+<meta property="og:title" content="Privacy Policy · EasyTarget Apps">
+<meta property="og:description" content="Privacy policy for EasyTarget's macOS apps and the easytargetapps.com website.">
+<meta property="og:url" content="https://easytargetapps.com/privacy/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Studio look, shared by easytargetgames.com and easytargetapps.com.
+   Quiet and precise, close to macOS. One accent (target red), used sparingly. */
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --surface-2: #eceef2;
+  --ink: #111418;
+  --ink-2: #3a404a;
+  --muted: #5d6470;
+  --line: #e3e6eb;
+  --btn-line: #d7dbe1;
+  --accent: #e0412f;
+  --solid: #111418;
+  --solid-ink: #ffffff;
+  --night: #0d0f12;
+  --night-ink: #eef0f3;
+  --night-2: #c3c8d0;
+  --night-muted: #9aa1ad;
+  --night-line: #262a31;
+  --warm: #fdf0ec;
+  --warm-line: #f6d6cd;
+  --shadow: 0 1px 2px rgba(17,20,24,.06), 0 20px 50px -30px rgba(17,20,24,.35);
+  --display: "Inter Tight", "Inter", -apple-system, "Segoe UI", system-ui, sans-serif;
+  --body: "Inter", -apple-system, "Segoe UI", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1114; --surface: #181b20; --surface-2: #23272e; --ink: #eceef1; --ink-2: #c6cad1;
+    --muted: #9aa1ad; --line: #2a2e35; --btn-line: #363b44; --accent: #ff5a47;
+    --solid: #eceef1; --solid-ink: #0f1114; --night: #08090b; --night-line: #2a2e35;
+    --warm: #2a1a17; --warm-line: #4a2a24;
+    --shadow: 0 0 0 1px #2a2e35; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1114; --surface: #181b20; --surface-2: #23272e; --ink: #eceef1; --ink-2: #c6cad1;
+  --muted: #9aa1ad; --line: #2a2e35; --btn-line: #363b44; --accent: #ff5a47;
+  --solid: #eceef1; --solid-ink: #0f1114; --night: #08090b; --night-line: #2a2e35;
+  --warm: #2a1a17; --warm-line: #4a2a24;
+    --shadow: 0 0 0 1px #2a2e35; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+a:hover { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 600; letter-spacing: -0.025em; line-height: 1.05; margin: 0; text-wrap: balance; }
+p { margin: 0; }
+img { max-width: 100%; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(24px, env(safe-area-inset-left, 0px)); padding-right: max(24px, env(safe-area-inset-right, 0px)); }
+.meta { font-family: var(--mono); font-size: 12.5px; color: var(--muted); letter-spacing: .02em; }
+
+/* Header */
+.site-head { border-bottom: 1px solid var(--line); }
+.site-head .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; padding-block: 14px; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--display); font-weight: 600; font-size: 17px; letter-spacing: -0.01em; }
+.brand:hover { color: var(--ink); }
+.brand span { color: var(--muted); font-weight: 500; }
+.brand svg { display: block; }
+.site-head nav { display: flex; gap: 8px 24px; flex-wrap: wrap; font-size: 14px; }
+.site-head nav a { text-decoration: none; color: var(--ink-2); }
+.site-head nav a.out { color: var(--muted); }
+
+/* Footer */
+footer { border-top: 1px solid var(--line); }
+footer .wrap { padding-block: 24px 36px; display: flex; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; font-size: 14px; color: var(--muted); }
+footer nav { display: flex; gap: 20px; flex-wrap: wrap; }
+
+/* Policy page */
+.policy { padding-block: 72px 80px; max-width: 760px; display: flex; flex-direction: column; gap: 16px; }
+.policy h1 { font-size: clamp(40px, 6vw, 56px); margin-bottom: 4px; }
+.policy h1 .dot { color: var(--accent); }
+.policy h2 { font-size: 24px; margin-top: 28px; }
+.policy h3 { font-size: 19px; margin-top: 14px; letter-spacing: -0.015em; }
+.policy p, .policy li { color: var(--ink-2); }
+.policy ul { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 6px; }
+.policy .lede { font-size: 19px; color: var(--ink); }
+.summary { background: var(--warm); border: 1px solid var(--warm-line); border-radius: 18px; padding: 26px 30px; margin-top: 8px; }
+.summary ul { gap: 4px; }
+@media (max-width: 560px) { .summary { padding: 22px 22px; } }
+</style>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="EasyTarget Apps, home">
+      <svg width="24" height="24" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="20" cy="20" r="10" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="20" cy="20" r="3.5" fill="var(--accent)"/></svg>
+      EasyTarget <span>Apps</span>
+    </a>
+    <nav aria-label="Site">
+      <a href="/#apps">Apps</a>
+      <a href="/#install">Installing</a>
+      <a href="/#tip">Tip jar</a>
+      <a class="out" href="https://easytargetgames.com/">Games ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap policy">
+  <span class="meta">Effective December 4, 2026</span>
+  <h1>Privacy Policy<span class="dot">.</span></h1>
+  <p class="lede">This policy covers every app on easytargetapps.com and the website itself. The short version: the apps don't collect your data. What you create in them stays on your Mac, or in your own iCloud where noted.</p>
+
+  <div class="summary">
+    <ul>
+      <li>No accounts, no ads, no analytics, no tracking.</li>
+      <li>I don't collect, sell or share personal information from the apps.</li>
+      <li>Your data stays on your device, or in your own iCloud account where an app says so.</li>
+    </ul>
+  </div>
+
+  <h2>Who I am</h2>
+  <p>EasyTarget Apps is made by Ed McFadden, an independent developer. In this policy, "I" and "me" mean Ed McFadden, and "the apps" means the apps listed below.</p>
+
+  <h2>What the apps collect</h2>
+  <p>None of the apps collect personal information or send it to me. They have no analytics, advertising or tracking code, and they don't require an account. Anything you type or create in an app is stored on your Mac. Some apps can store it in your own iCloud account instead, which Apple handles under <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's privacy policy</a>. I can't see or access anything stored in your iCloud.</p>
+
+  <h2>App by app</h2>
+
+  <h3>Journal</h3>
+  <p>Your journal entries are stored on your Mac, or in your own iCloud if you choose to keep them there. They aren't sent to me or anyone else.</p>
+
+  <h3>Markdown Notes</h3>
+  <p>Your notes are plain Markdown files stored on your Mac. They aren't sent to me or anyone else.</p>
+
+  <h3>Subscription Tracker</h3>
+  <p>The subscriptions, prices and dates you enter are stored on your Mac. They aren't sent to me or anyone else. The app doesn't connect to your bank or any payment service.</p>
+
+  <h3>Volume Key Interceptor</h3>
+  <p>To catch the volume keys, macOS asks you to allow the app under Privacy &amp; Security → Accessibility. That permission lets the app see key presses. It only acts on the volume keys, and it doesn't record, store or send any keystrokes. You can turn the permission off at any time in System Settings.</p>
+
+  <h3>Claude Usage</h3>
+  <!-- TODO(Ed): confirm how Claude Usage gets usage data before merging. -->
+  <p>Claude Usage reads your Claude usage so it can show it in the menu bar and widget. It doesn't send that information to me. Claude Usage is not affiliated with or endorsed by Anthropic.</p>
+
+  <h3>Your Messaging Journey</h3>
+  <p>To build your year in review, the app reads your Messages history on your Mac, with read-only access. All analysis happens on your Mac. Nothing is uploaded, and the app never connects to the internet. The app never changes or deletes your messages.</p>
+
+  <h2>Permissions</h2>
+  <p>Some apps ask macOS for permission to do their job, such as Accessibility access for Volume Key Interceptor or access to your Messages history for Your Messaging Journey. Each permission is used only for the feature described above. You can review or remove them any time in System Settings → Privacy &amp; Security.</p>
+
+  <h2>This website</h2>
+  <p>easytargetapps.com has no cookies, analytics or ads. A few outside services are involved in showing it:</p>
+  <ul>
+    <li>The site and the app downloads are hosted on GitHub. GitHub may log basic technical information, such as your IP address, under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub's privacy statement</a>.</li>
+    <li>The site's fonts load from Google Fonts, which receives your IP address under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a>.</li>
+    <li>The tip jar buttons take you to PayPal. If you send a tip, PayPal handles the payment under <a href="https://www.paypal.com/myaccount/privacy/privacyhub" target="_blank" rel="noopener">PayPal's privacy statement</a>, and I receive the details PayPal shares with recipients, such as your name and the amount.</li>
+  </ul>
+
+  <h2>Email</h2>
+  <p>If you email me, I receive your email address and whatever you write. I use it only to reply to you and to fix or improve the apps. I don't share it, and I'll delete it if you ask.</p>
+
+  <h2>Children</h2>
+  <p>The apps aren't directed at children under 13, and I don't knowingly collect personal information from anyone, including children.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, I'll update it on this page and change the effective date at the top. If an app ever starts collecting data, this page will say so before that version is released.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy? Email <a href="mailto:support@easytargetapps.com">support@easytargetapps.com</a>.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Made by Ed McFadden. © 2026</p>
+    <nav aria-label="Elsewhere"><a href="mailto:support@easytargetapps.com">Support</a><a href="/privacy/" aria-current="page">Privacy</a><a href="https://easytargetgames.com/">EasyTarget Games</a><a href="https://github.com/OriginalEasyTarget/easytargetapps">Apps on GitHub</a></nav>
+  </div>
+</footer>
+</body>
+</html>
