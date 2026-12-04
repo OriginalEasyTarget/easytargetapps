@@ -37,6 +37,8 @@
   --night-2: #c3c8d0;
   --night-muted: #9aa1ad;
   --night-line: #262a31;
+  --warm: #fdf0ec;
+  --warm-line: #f6d6cd;
   --shadow: 0 1px 2px rgba(17,20,24,.06), 0 20px 50px -30px rgba(17,20,24,.35);
   --display: "Inter Tight", "Inter", -apple-system, "Segoe UI", system-ui, sans-serif;
   --body: "Inter", -apple-system, "Segoe UI", system-ui, sans-serif;
@@ -48,6 +50,7 @@
     --bg: #0f1114; --surface: #181b20; --surface-2: #23272e; --ink: #eceef1; --ink-2: #c6cad1;
     --muted: #9aa1ad; --line: #2a2e35; --btn-line: #363b44; --accent: #ff5a47;
     --solid: #eceef1; --solid-ink: #0f1114; --night: #08090b; --night-line: #2a2e35;
+    --warm: #2a1a17; --warm-line: #4a2a24;
     --shadow: 0 0 0 1px #2a2e35; color-scheme: dark;
   }
 }
@@ -55,7 +58,8 @@
   --bg: #0f1114; --surface: #181b20; --surface-2: #23272e; --ink: #eceef1; --ink-2: #c6cad1;
   --muted: #9aa1ad; --line: #2a2e35; --btn-line: #363b44; --accent: #ff5a47;
   --solid: #eceef1; --solid-ink: #0f1114; --night: #08090b; --night-line: #2a2e35;
-  --shadow: 0 0 0 1px #2a2e35; color-scheme: dark;
+  --warm: #2a1a17; --warm-line: #4a2a24;
+    --shadow: 0 0 0 1px #2a2e35; color-scheme: dark;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -103,6 +107,12 @@ img { max-width: 100%; }
 .about .col { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
 .about h2 { font-size: 24px; }
 .about p { color: var(--ink-2); font-size: 16px; }
+.about .wrap { gap: 24px; align-items: stretch; }
+.about .col { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 32px 34px; box-shadow: var(--shadow); }
+.about .col:first-child { background: var(--warm); border-color: var(--warm-line); }
+.about .col:first-child h2::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); margin-right: 12px; vertical-align: middle; position: relative; top: -2px; }
+.about .btns { margin-top: 6px; }
+@media (max-width: 560px) { .about .col { padding: 26px 24px; } }
 
 /* Footer */
 footer { border-top: 1px solid var(--line); }
@@ -285,7 +295,7 @@ footer nav { display: flex; gap: 20px; flex-wrap: wrap; }
     <div class="wrap">
       <div class="col">
         <h2>Why EasyTarget?</h2>
-        <p>My online gaming started with the Doom demo, which I downloaded from my college's public FTP server. If you know, you know. I had no idea what I was doing, so I was an easy target. The name stuck. 🤷‍♂️</p>
+        <p>My online gaming started with the Doom demo, which I downloaded from my college's public FTP server. If you know, you know. I had no idea what I was doing, so I was an easy target. The name stuck.</p>
         <p>I also make a few free games. They're over at <a href="https://easytargetgames.com/">easytargetgames.com</a>.</p>
         <p>Found a bug, have a question, or an idea for an app? Email me at <a href="mailto:support@easytargetapps.com">support@easytargetapps.com</a>.</p>
       </div>
