@@ -132,17 +132,10 @@ footer nav { display: flex; gap: 20px; flex-wrap: wrap; }
 .app .act { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
 .app .notes { font-size: 14px; color: var(--muted); }
 .btn.soon { cursor: default; color: var(--ink-2); }
-/* Apple's official store badges, loaded from Apple's Marketing Tools as Apple's embed code does.
-   Black badge on the light page, white badge on the dark page. Don't restyle the artwork. */
+/* Apple's official "Download on the App Store" badge (img/app-store-badge.svg, from developer.apple.com).
+   Unmodified artwork; Apple's black badge has its own grey outline, so it works on the light and dark page. */
 .store-badge { display: inline-block; line-height: 0; border-radius: 9px; }
 .store-badge img { height: 44px; width: auto; display: block; }
-.store-badge .on-dark { display: none; }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .store-badge .on-light { display: none; }
-  :root:not([data-theme="light"]) .store-badge .on-dark { display: block; }
-}
-:root[data-theme="dark"] .store-badge .on-light { display: none; }
-:root[data-theme="dark"] .store-badge .on-dark { display: block; }
 .app h3 .platform { display: inline-block; vertical-align: middle; position: relative; top: -2px; margin-left: 8px; padding: 2px 8px; border-radius: 6px; border: 1px solid var(--btn-line); font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: .02em; color: var(--ink-2); }
 @media (max-width: 760px) {
   .app { grid-template-columns: 64px minmax(0, 1fr); align-items: start; }
@@ -238,8 +231,7 @@ footer nav { display: flex; gap: 20px; flex-wrap: wrap; }
         <!-- Once Humidity Sensors is live, replace the two lines above with this, putting in its App Store link.
              It runs on Mac and iOS, so it uses the plain "App Store" badge rather than the Mac App Store one:
         <a class="store-badge" href="APP_STORE_LINK" target="_blank" rel="noopener" aria-label="Download Humidity Sensors on the App Store">
-          <img class="on-light" src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" width="132" height="44">
-          <img class="on-dark" src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/white/en-us?size=250x83" alt="Download on the App Store" width="132" height="44">
+          <img src="img/app-store-badge.svg" alt="Download on the App Store" width="132" height="44">
         </a>
         -->
       </div>
@@ -306,8 +298,7 @@ footer nav { display: flex; gap: 20px; flex-wrap: wrap; }
       </div>
       <div class="act">
         <a class="store-badge" href="https://apps.apple.com/us/app/your-daily-park/id6759574758" target="_blank" rel="noopener" aria-label="Download Your Daily Park on the App Store">
-          <img class="on-light" src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" width="132" height="44">
-          <img class="on-dark" src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/white/en-us?size=250x83" alt="Download on the App Store" width="132" height="44">
+          <img src="img/app-store-badge.svg" alt="Download on the App Store" width="132" height="44">
         </a>
         <span class="notes">Free for iPhone &amp; iPad</span>
       </div>
