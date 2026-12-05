@@ -3,16 +3,16 @@
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta charset="utf-8">
-<title>EasyTarget Apps</title>
-<meta name="description" content="Small, free macOS apps from EasyTarget. Download, drag to Applications, done. No ads or sign-ups.">
+<title>EasyTarget Apps · Mac &amp; iOS Apps</title>
+<meta name="description" content="Small, free Mac and iOS apps from EasyTarget. No ads or sign-ups.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="EasyTarget Apps">
-<meta property="og:title" content="EasyTarget Apps">
-<meta property="og:description" content="Small, free macOS apps from EasyTarget. Download, drag to Applications, done. No ads or sign-ups.">
+<meta property="og:title" content="EasyTarget Apps · Mac &amp; iOS Apps">
+<meta property="og:description" content="Small, free Mac and iOS apps from EasyTarget. No ads or sign-ups.">
 <meta property="og:url" content="https://easytargetapps.com/">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="EasyTarget Apps">
-<meta name="twitter:description" content="Small, free macOS apps from EasyTarget. Download, drag to Applications, done. No ads or sign-ups.">
+<meta name="twitter:title" content="EasyTarget Apps · Mac &amp; iOS Apps">
+<meta name="twitter:description" content="Small, free Mac and iOS apps from EasyTarget. No ads or sign-ups.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -132,6 +132,7 @@ footer nav { display: flex; gap: 20px; flex-wrap: wrap; }
 .app .act { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
 .app .notes { font-size: 14px; color: var(--muted); }
 .btn.soon { cursor: default; color: var(--ink-2); }
+.app h3 .platform { display: inline-block; vertical-align: middle; position: relative; top: -2px; margin-left: 8px; padding: 2px 8px; border-radius: 6px; border: 1px solid var(--btn-line); font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: .02em; color: var(--ink-2); }
 @media (max-width: 760px) {
   .app { grid-template-columns: 64px minmax(0, 1fr); align-items: start; }
   .app .icon { width: 64px; height: 64px; }
@@ -167,9 +168,9 @@ footer nav { display: flex; gap: 20px; flex-wrap: wrap; }
 
 <main>
   <section class="wrap hero">
-    <span class="meta">Free macOS apps · no ads · no accounts · no subscriptions</span>
+    <span class="meta">Free Mac &amp; iOS apps · no ads · no accounts · no subscriptions</span>
     <h1>Small Mac apps, free to download<span class="dot">.</span></h1>
-    <p>A few apps I've made for macOS. Download one, drag it to Applications, and you're done.</p>
+    <p>A few apps I've made for macOS, plus one for iPhone. Download a Mac app, drag it to Applications, and you're done.</p>
   </section>
 
   <section class="wrap apps" id="apps" aria-labelledby="apps-title">
@@ -278,6 +279,19 @@ footer nav { display: flex; gap: 20px; flex-wrap: wrap; }
       </div>
     </article>
 
+    <article class="app" aria-labelledby="your-daily-park-title">
+      <img class="icon" src="img/your-daily-park-icon.png" alt="" width="80" height="80">
+      <div class="info">
+        <h3 id="your-daily-park-title">Your Daily Park <span class="platform">iPhone &amp; iPad</span></h3>
+        <p>Discover a different U.S. National Park every day. Each day brings a new featured park with landscape photos, a short history from Wikipedia, and an interactive map. A Park Clock widget shows the time over today's park photo.</p>
+        <span class="meta">Lifestyle · iOS 26.2+ · Widget · Syncs with iCloud</span>
+      </div>
+      <div class="act">
+        <a class="btn solid" href="https://apps.apple.com/us/app/your-daily-park/id6759574758" target="_blank" rel="noopener" aria-label="Get Your Daily Park on the App Store">App Store</a>
+        <span class="notes">Free for iPhone &amp; iPad</span>
+      </div>
+    </article>
+
     <article class="app" aria-labelledby="your-messaging-journey-title">
       <img class="icon" src="img/your-messaging-journey-icon.png" alt="" width="80" height="80">
       <div class="info">
@@ -295,7 +309,7 @@ footer nav { display: flex; gap: 20px; flex-wrap: wrap; }
 
   <section class="install" id="install" aria-labelledby="install-title">
     <div class="wrap">
-      <h2 id="install-title">Installing an app</h2>
+      <h2 id="install-title">Installing downloaded Mac apps</h2>
       <ol class="steps">
         <li><span class="meta">Step 1</span><strong>Download</strong><span>Click Download. The file lands in your Downloads folder.</span></li>
         <li><span class="meta">Step 2</span><strong>Unzip it</strong><span>Safari usually unzips it for you, so the app may already be in Downloads. If you see a .zip instead, double-click it.</span></li>
