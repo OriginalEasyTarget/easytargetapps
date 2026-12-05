@@ -1,6 +1,6 @@
 # EasyTarget Apps
 
-Download page for free macOS apps at https://easytargetapps.com (custom domain set in `CNAME`).
+Download page for free Mac and iOS apps at https://easytargetapps.com (custom domain set in `CNAME`).
 Sister site to [EasyTarget Games](https://easytargetgames.com).
 
 Plain static HTML, no build step. Edit `index.html`, and put app icons in `img/`.
