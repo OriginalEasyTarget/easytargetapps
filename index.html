@@ -131,6 +131,7 @@ footer nav { display: flex; gap: 20px; flex-wrap: wrap; }
 .app .info p { color: var(--ink-2); font-size: 16px; }
 .app .act { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
 .app .notes { font-size: 14px; color: var(--muted); }
+.btn.soon { cursor: default; color: var(--ink-2); }
 @media (max-width: 760px) {
   .app { grid-template-columns: 64px minmax(0, 1fr); align-items: start; }
   .app .icon { width: 64px; height: 64px; }
@@ -199,6 +200,32 @@ footer nav { display: flex; gap: 20px; flex-wrap: wrap; }
     </article>
     -->
 
+    <article class="app" aria-labelledby="claude-usage-title">
+      <img class="icon" src="img/claude-usage-icon.png" alt="" width="80" height="80">
+      <div class="info">
+        <h3 id="claude-usage-title">Claude Usage</h3>
+        <p>Shows your Claude usage as a percentage right in the menu bar. The Claude app's own menu bar icon only shows the number once you open its menu. This one keeps it visible at a glance.</p>
+        <span class="meta">Utility · macOS 15+ · Menu bar · Widget · Not affiliated with Anthropic</span>
+      </div>
+      <div class="act">
+        <a class="btn solid" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/download/claude-usage/Claude.Usage.zip" aria-label="Download Claude Usage">Download</a>
+        <a class="notes" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/tag/claude-usage" target="_blank" rel="noopener">Release notes</a>
+      </div>
+    </article>
+
+    <article class="app" aria-labelledby="humidity-sensors-title">
+      <img class="icon" src="img/humidity-sensors-icon.png" alt="" width="80" height="80">
+      <div class="info">
+        <h3 id="humidity-sensors-title">Humidity Sensors</h3>
+        <p>Keep an eye on the humidity sensors in your Apple Home. See current levels at a glance in the menu bar or a widget, and get an alert when a room goes out of the range you set.</p>
+        <span class="meta">Utility · macOS 15+ · Menu bar · Widget · Uses Apple Home</span>
+      </div>
+      <div class="act">
+        <span class="btn soft soon" aria-disabled="true">Coming soon</span>
+        <span class="notes">Free on the Mac App Store</span>
+      </div>
+    </article>
+
     <article class="app" aria-labelledby="journal-title">
       <img class="icon" src="img/journal-icon.png" alt="" width="80" height="80">
       <div class="info">
@@ -248,19 +275,6 @@ footer nav { display: flex; gap: 20px; flex-wrap: wrap; }
       <div class="act">
         <a class="btn solid" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/download/volume-key-interceptor/Volume.Key.Interceptor.zip" aria-label="Download Volume Key Interceptor">Download</a>
         <a class="notes" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/tag/volume-key-interceptor" target="_blank" rel="noopener">Release notes</a>
-      </div>
-    </article>
-
-    <article class="app" aria-labelledby="claude-usage-title">
-      <img class="icon" src="img/claude-usage-icon.png" alt="" width="80" height="80">
-      <div class="info">
-        <h3 id="claude-usage-title">Claude Usage</h3>
-        <p>Shows your Claude usage as a percentage right in the menu bar. The Claude app's own menu bar icon only shows the number once you open its menu. This one keeps it visible at a glance.</p>
-        <span class="meta">Utility · macOS 15+ · Menu bar · Widget · Not affiliated with Anthropic</span>
-      </div>
-      <div class="act">
-        <a class="btn solid" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/download/claude-usage/Claude.Usage.zip" aria-label="Download Claude Usage">Download</a>
-        <a class="notes" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/tag/claude-usage" target="_blank" rel="noopener">Release notes</a>
       </div>
     </article>
 
