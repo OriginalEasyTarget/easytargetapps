@@ -186,9 +186,12 @@ footer nav { display: flex; gap: 20px; flex-wrap: wrap; }
 
     <!--
       To add an app, make a release in this repo tagged with the app's id (e.g. "journal"),
-      attach the .zip, and copy this block. Link the download button to
+      attach the .zip, and copy this block. Then copy download/journal/ and notes/journal/
+      to download/<tag>/ and notes/<tag>/, and in each copy change the name and the GitHub URL
+      everywhere it appears. The download page forwards to
         https://github.com/OriginalEasyTarget/easytargetapps/releases/download/<tag>/<File>.zip
       (GitHub turns spaces in file names into periods.)
+      Link the buttons to /download/<tag>/ and /notes/<tag>/ so they show easytargetapps.com.
       To ship an update, edit that release and replace the zip with one of the same name.
       Put the app icon (a square PNG, 256px or larger) in img/ as <id>-icon.png.
 
@@ -200,8 +203,8 @@ footer nav { display: flex; gap: 20px; flex-wrap: wrap; }
         <span class="meta">Utility · macOS 14+ · One short fact</span>
       </div>
       <div class="act">
-        <a class="btn solid" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/download/TAG/App.Name.zip" aria-label="Download App Name">Download</a>
-        <a class="notes" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/tag/TAG" target="_blank" rel="noopener">Release notes</a>
+        <a class="btn solid" href="/download/TAG/" aria-label="Download App Name">Download</a>
+        <a class="notes" href="/notes/TAG/" target="_blank" rel="noopener">Release notes</a>
       </div>
     </article>
     -->
@@ -214,8 +217,8 @@ footer nav { display: flex; gap: 20px; flex-wrap: wrap; }
         <span class="meta">Utility · macOS 15+ · Menu bar · Widget · Not affiliated with Anthropic</span>
       </div>
       <div class="act">
-        <a class="btn solid" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/download/claude-usage/Claude.Usage.zip" aria-label="Download Claude Usage">Download</a>
-        <a class="notes" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/tag/claude-usage" target="_blank" rel="noopener">Release notes</a>
+        <a class="btn solid" href="/download/claude-usage/" aria-label="Download Claude Usage">Download</a>
+        <a class="notes" href="/notes/claude-usage/" target="_blank" rel="noopener">Release notes</a>
         <span class="updated" data-release="claude-usage">Updated: <time datetime="2026-12-02">Dec 2, 2026</time></span>
       </div>
     </article>
@@ -260,8 +263,8 @@ footer nav { display: flex; gap: 20px; flex-wrap: wrap; }
         <span class="meta">Writing · macOS 15+ · Stays on your Mac</span>
       </div>
       <div class="act">
-        <a class="btn solid" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/download/journal/Journal.zip" aria-label="Download Journal">Download</a>
-        <a class="notes" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/tag/journal" target="_blank" rel="noopener">Release notes</a>
+        <a class="btn solid" href="/download/journal/" aria-label="Download Journal">Download</a>
+        <a class="notes" href="/notes/journal/" target="_blank" rel="noopener">Release notes</a>
         <span class="updated" data-release="journal">Updated: <time datetime="2026-12-02">Dec 2, 2026</time></span>
       </div>
     </article>
@@ -274,8 +277,8 @@ footer nav { display: flex; gap: 20px; flex-wrap: wrap; }
         <span class="meta">Books · macOS 26+ · Syncs with iCloud · Imports Libby, Audible &amp; BookBuddy</span>
       </div>
       <div class="act">
-        <a class="btn solid" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/download/lectura/Lectura.zip" aria-label="Download Lectura">Download</a>
-        <a class="notes" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/tag/lectura" target="_blank" rel="noopener">Release notes</a>
+        <a class="btn solid" href="/download/lectura/" aria-label="Download Lectura">Download</a>
+        <a class="notes" href="/notes/lectura/" target="_blank" rel="noopener">Release notes</a>
         <span class="updated" data-release="lectura">Updated: <time datetime="2026-12-20">Dec 20, 2026</time></span>
       </div>
     </article>
@@ -288,8 +291,8 @@ footer nav { display: flex; gap: 20px; flex-wrap: wrap; }
         <span class="meta">Notes · macOS 15+ · Plain Markdown files</span>
       </div>
       <div class="act">
-        <a class="btn solid" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/download/markdown-notes/Markdown.Notes.zip" aria-label="Download Markdown Notes">Download</a>
-        <a class="notes" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/tag/markdown-notes" target="_blank" rel="noopener">Release notes</a>
+        <a class="btn solid" href="/download/markdown-notes/" aria-label="Download Markdown Notes">Download</a>
+        <a class="notes" href="/notes/markdown-notes/" target="_blank" rel="noopener">Release notes</a>
         <span class="updated" data-release="markdown-notes">Updated: <time datetime="2026-12-02">Dec 2, 2026</time></span>
       </div>
     </article>
@@ -302,8 +305,8 @@ footer nav { display: flex; gap: 20px; flex-wrap: wrap; }
         <span class="meta">Money · macOS 26+ · Monthly &amp; annual totals</span>
       </div>
       <div class="act">
-        <a class="btn solid" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/download/subscription-tracker/Subscription.Tracker.zip" aria-label="Download Subscription Tracker">Download</a>
-        <a class="notes" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/tag/subscription-tracker" target="_blank" rel="noopener">Release notes</a>
+        <a class="btn solid" href="/download/subscription-tracker/" aria-label="Download Subscription Tracker">Download</a>
+        <a class="notes" href="/notes/subscription-tracker/" target="_blank" rel="noopener">Release notes</a>
         <span class="updated" data-release="subscription-tracker">Updated: <time datetime="2026-12-06">Dec 6, 2026</time></span>
       </div>
     </article>
@@ -316,8 +319,8 @@ footer nav { display: flex; gap: 20px; flex-wrap: wrap; }
         <span class="meta">Utility · macOS 13+ · Menu bar · Needs Accessibility access</span>
       </div>
       <div class="act">
-        <a class="btn solid" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/download/volume-key-interceptor/Volume.Key.Interceptor.zip" aria-label="Download Volume Key Interceptor">Download</a>
-        <a class="notes" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/tag/volume-key-interceptor" target="_blank" rel="noopener">Release notes</a>
+        <a class="btn solid" href="/download/volume-key-interceptor/" aria-label="Download Volume Key Interceptor">Download</a>
+        <a class="notes" href="/notes/volume-key-interceptor/" target="_blank" rel="noopener">Release notes</a>
         <span class="updated" data-release="volume-key-interceptor">Updated: <time datetime="2026-12-02">Dec 2, 2026</time></span>
       </div>
     </article>
@@ -346,8 +349,8 @@ footer nav { display: flex; gap: 20px; flex-wrap: wrap; }
         <span class="meta">Lifestyle · macOS 26.2+ · Stays on your Mac · Never goes online</span>
       </div>
       <div class="act">
-        <a class="btn solid" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/download/your-messaging-journey/Your.Messaging.Journey.zip" aria-label="Download Your Messaging Journey">Download</a>
-        <a class="notes" href="https://github.com/OriginalEasyTarget/easytargetapps/releases/tag/your-messaging-journey" target="_blank" rel="noopener">Release notes</a>
+        <a class="btn solid" href="/download/your-messaging-journey/" aria-label="Download Your Messaging Journey">Download</a>
+        <a class="notes" href="/notes/your-messaging-journey/" target="_blank" rel="noopener">Release notes</a>
         <span class="updated" data-release="your-messaging-journey">Updated: <time datetime="2026-12-03">Dec 3, 2026</time></span>
       </div>
     </article>
